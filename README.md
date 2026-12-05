@@ -26,14 +26,16 @@
 <!-- ═══════════════════════════ AT A GLANCE ═══════════════════════════ -->
 ## ⚡ At a Glance
 
+> [!TIP]
+> **Open to** research collaboration, SWE / ML roles and interesting side projects — [say hi](mailto:sefayetalam14@gmail.com) 👋
+
 |  |  |
 | :-- | :-- |
 | 💼 **Now** | Software Engineer @ **Frontier Semiconductor Bangladesh** — Windows desktop software in C++ / MFC |
-| 📄 **Latest paper** | **MAGE-SBF** — accepted at **IEEE ICCIT 2026** (presenting 18–20 Dec, Cox's Bazar) |
+| 📄 **Latest paper** | **MAGE-SBF** — accepted at **IEEE ICCIT 2026** (presenting 18–20 Dec, Cox's Bazar) · sarcasm-detection paper under review at *IEEE Access* |
 | 🔬 **Researching** | NLP · multimodal misinformation · deep learning — a journal manuscript in progress |
-| ⚔️ **Competing** | Codeforces **Expert** · CodeChef **5★** · LeetCode **Knight** · AtCoder **Cyan** · **3500+** solved |
+| ⚔️ **Competing** | Codeforces **Expert** (max 1770) · CodeChef **5★** · LeetCode **Knight** · AtCoder **Cyan** · **3500+** solved |
 | 🎓 **Education** | B.Sc. in CSE, **RUET** (2022 – 2026) · former mentor at RUET Analytical Programming Lab |
-| 🤝 **Open to** | Research collaboration · SWE / ML roles · interesting side projects |
 
 <!-- ═══════════════════════════ EXPERIENCE ═══════════════════════════ -->
 ## 🧭 Journey
@@ -54,11 +56,12 @@
 <!-- ═══════════════════════════ RESEARCH ═══════════════════════════ -->
 ## 🔬 Research
 
-> **MAGE-SBF: Leakage-Audited Similarity-Boosted Fusion for Out-of-Context Image-Caption Detection**
-> *Accepted — 29th International Conference on Computer and Information Technology (ICCIT 2026), IEEE Bangladesh Section*
+> [!IMPORTANT]
+> **MAGE-SBF: Leakage-Audited Similarity-Boosted Fusion for Out-of-Context Image-Caption Detection**<br/>
+> *Accepted — 29th International Conference on Computer and Information Technology (ICCIT 2026), IEEE Bangladesh Section*<br/>
 > CLIP ViT-L/14 features + stacked ensemble · **AUROC 87.43%** on NewsCLIPpings · **84.21%** on MMFakeBench
 
-- 🧪 **Undergrad thesis** — Bengali sarcasm detection with cross-corpus transfer
+- 🧪 **Sarcasm detection (NLP thesis)** — submitted to *IEEE Access*, under review
 - ✍️ **Ongoing** — NLP journal manuscript (details soon)
 
 <!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
@@ -66,7 +69,7 @@
 
 | | Project | What it does | Stack |
 | :-: | :-- | :-- | :-- |
-| 🌾 | **UNKNOWNS AgriSense** <br/><sub>Top 20 / 700 · IUT Agentic AI Hackathon</sub> | Multi-agent crop planner — explainable crop ranking, financial projections, leaf-disease detection, Bengali/Banglish voice input, weather alerts | LangGraph · FastAPI · Next.js · pgvector · TFLite |
+| 🌾 | **[UNKNOWNS AgriSense](https://agrisense-web-nine.vercel.app/)** <br/><sub>Top 20 / 700 · IUT Agentic AI Hackathon</sub> | Multi-agent crop planner — explainable crop ranking, financial projections, leaf-disease detection, Bengali/Banglish voice input, weather alerts | LangGraph · FastAPI · Next.js · pgvector · TFLite |
 | 💬 | **[SellSense](https://github.com/Sefayet-Alam/SellSense_LangChain)** | Turns buyer–seller chats into structured, searchable records | LangChain · LLMs · JS |
 | 📘 | **[Codebook App](https://github.com/Sefayet-Alam/Codebook-App)** | Code-snippet manager with real-time sync, AI review & PDF export | Flutter · Firebase · Groq |
 | 🗂️ | **[Blog-Agency-App](https://github.com/Sefayet-Alam/Blog_app)** | Role-aware dashboard for blogs, teams & services | React · Express · MongoDB |
@@ -103,7 +106,7 @@
 </p>
 
 <p align="center">
-  <a href="https://codeforces.com/profile/The_Ruthless"><img src="https://img.shields.io/badge/Codeforces-Expert-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
+  <a href="https://codeforces.com/profile/The_Ruthless"><img src="https://img.shields.io/badge/Codeforces-Expert%20(max%201770)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
   <a href="https://www.codechef.com/users/ghost_014"><img src="https://img.shields.io/badge/CodeChef-5★%20(max%202019)-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
   <a href="https://atcoder.jp/users/Ruthless__"><img src="https://img.shields.io/badge/AtCoder-Cyan-00C0C0?style=for-the-badge&logoColor=white"/></a>
   <a href="https://leetcode.com/u/SefayetAlam_14/"><img src="https://img.shields.io/badge/LeetCode-Knight-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
@@ -145,13 +148,8 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sefayet-Alam&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="activity graph"/>
 </p>
 
-<!-- Snake needs .github/workflows/snake.yml in this repo (see setup note) -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sefayet-Alam/Sefayet-Alam/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sefayet-Alam/Sefayet-Alam/output/snake.svg"/>
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/Sefayet-Alam/Sefayet-Alam/output/snake.svg"/>
-  </picture>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="dev quote"/>
 </p>
 
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
